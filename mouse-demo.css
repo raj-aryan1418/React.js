@@ -1,0 +1,20 @@
+
+.border-style{
+    border: 2px solid gray;
+    padding: 5px;
+    width: 60px;
+}
+.border-style:hover{
+    border: 2px solid blue;
+    cursor: grab;
+
+}
+
+.preview-border{
+    border: 2px solid black;
+    box-shadow: 5px 5px 5px 5px rgb(241, 37, 14);
+    padding: 10px;
+}
+
+
+

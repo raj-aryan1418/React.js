@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Argument Event</title>
+
+    <script>
+        function Player(obj,e,...params){
+            let [id, songName, details] =params;
+            document.write(`Song ID : ${id} <br> Name : ${songName} <br> Music By : ${details.Music} <br> Button Name : ${obj.name}  <br> XPosition : ${e.clientX}`)
+
+        }
+
+
+    </script>
+</head>
+<body>
+    <button name="Play" onclick="Player(this,event,101,'song-1', {Music:'Arjit', Artist:'Singh'})">  Play</button>
+    
+</body>
+</html>

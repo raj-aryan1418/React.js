@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Id Envent Function</title>
+    <script>
+        function bodyload(){
+            document.getElementById("Play").addEventListener("click",(e) => {
+                document.write(`Button ID : ${e.target.id} <br> X = ${e.clientX} <br> Y = ${e.clientY}<br> Name : ${e.target.name} `)
+
+            })
+            
+        }
+
+    </script>
+</head>
+<body onload="bodyload()">
+    <button name="Player" id="Play"> Play Button </button>
+    
+</body>
+</html>

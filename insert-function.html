@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+
+        function bodyload(){
+
+        var btnSearch = document.createElement("button");
+
+        btnSearch.innerHTML="Search";
+
+        btnSearch.addEventListener("click",()=>{
+
+            document.write("Searching")
+        })
+
+
+        document.querySelector("body").appendChild(btnSearch);
+
+        document.getElementById("btnInsert").addEventListener("click",()=>{
+                    document.write("Record Deleted")
+        })
+    }
+
+    </script>
+</head>
+<body  onload="bodyload()">
+
+   
+    <button id="btnInsert"> Delete </button>
+        
+</body>
+</html>

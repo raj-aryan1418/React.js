@@ -1,0 +1,21 @@
+{
+    "title":"Apple iphone 17pro (white, 256 GB)",
+    "price":"79900",
+    "image": "src/images/iphone.png",
+    "discountPercentage":"7.8%",
+    "stock":"12",
+    "rating":{
+        "ratings":54322,
+        "reviews":1194,
+        "rate":4.9
+    },
+    "features":[
+        "256 GB ROM",
+        "1.549 cm (6.1 inch) Super Retina XDR Display",
+        "48MP + 12MP | 12MP Front Camera",
+        "A18 Chip, 6 Core Processor",
+        "1 Year Warranty for phone and 1 year warranty for in box Accessories"
+
+    ] 
+
+}

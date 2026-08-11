@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Argument Function </title>
+
+    <script>
+        function Player( obj,e ){
+
+            console.log(`${obj,e}`)
+            console.log(`X = ${e.clientX}\n  Shift Key = ${e.ShiftKey}\n Key = ${e.KeyCode} `)
+
+            switch(obj.name){
+                case "Play": 
+                console.log('Play Video');
+                break;
+
+                case "Pause":
+                    console.log('Pause Video');
+                    break;
+
+                    case "Stop":
+                        console.log('Stop Video')
+                        break;
+            }
+
+            
+
+            
+
+        }
+        
+
+    </script>
+
+
+
+</head>
+<body>
+
+    <button name="Play" onclick="Player( this,event )"> Play </button>
+    <button name="Pause" onclick="Player( this,event )"> Pause </button>
+    <button name="Stop" onclick="Player( this,event )"> Stop </button>
+    
+</body>
+</html>

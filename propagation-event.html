@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Propagation Event </title>
+
+
+    <script>
+
+
+
+
+        function headerClick() {
+            alert("Header Click")
+        }
+        function searchClick(e) {
+            e.stopPropagation();
+
+            alert('Search Click')
+        }
+
+
+
+    </script>
+</head>
+
+<body>
+    <header onclick="headerClick()" class="border-2">
+
+        <h1> Welcome to Amazon </h1>
+        <button onclick="searchClick(event)"> Search </button>
+    </header>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var uname = "john";
+        function bodyload(e) {
+            document.getElementById("txtName").value = uname;
+            document.getElementById("lblName").textContent = uname;
+        }
+        function Update() {
+            uname = document.getElementById("txtName").value;
+            document.getElementById("lblName").textContent = uname;
+        }
+    </script>
+
+</head>
+
+<body onload="bodyload()">
+    <form onsubmit="FormSubmit(event)">
+        <input type="text" id="txtName" onblur="Update()">
+        <p>Hollo ! <span id="lblName"></span></p>
+    </form>
+</body>
+
+</html>
